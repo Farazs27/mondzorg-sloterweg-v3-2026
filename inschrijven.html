@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inschrijven - Mondzorg Sloterweg</title>
+    <link rel="stylesheet" href="css/style.css?v=6">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class="logo" href="index.html" aria-label="Mondzorg Sloterweg">
+                <img src="assets/logos/logo.png" alt="Mondzorg Sloterweg">
+            </a>
+            <ul class="nav-menu" id="primary-navigation">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="behandelingen.html">BEHANDELINGEN</a></li>
+                <li><a href="esthetische-analyse.html">SMILE MAKEOVER</a></li>
+                <li><a href="team.html">ONS TEAM</a></li>
+                <li><a href="inschrijven.html" class="active">INSCHRIJVEN</a></li>
+                <li><a href="tarieven.html">TARIEVEN</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+            <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>INSCHRIJVEN</h1>
+            <p>Word patiënt bij Mondzorg Sloterweg</p>
+        </div>
+    </section>
+
+    <!-- Selection Funnel -->
+    <section class="selection-funnel" id="selectionFunnel">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kies hieronder welk zorgtraject het beste aansluit op uw wensen.</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="funnel-options">
+                <div class="funnel-card" data-option="algemene">
+                    <h3>Algemene Tandheelkunde</h3>
+                    <p>Voor algemene mondzorg, controles en dagelijkse tandheelkundige zorg.</p>
+                    <p style="margin-top: 20px; font-weight: 500;">U kunt hier terecht voor:</p>
+                    <ul class="funnel-services">
+                        <li>Periodieke controles</li>
+                        <li>Röntgenfoto's</li>
+                        <li>Mondhygiëne</li>
+                        <li>Vullingen</li>
+                        <li>Pijnklachten</li>
+                        <li>Esthetische basisbehandelingen</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="selectOption('algemene')">Algemene Tandheelkunde</button>
+                </div>
+                <div class="funnel-card" data-option="cosmetische">
+                    <h3>Cosmetische & Restauratieve Tandheelkunde</h3>
+                    <p>Voor patiënten die hoogwaardige, esthetische of duurzame oplossingen zoeken.</p>
+                    <p style="margin-top: 20px; font-weight: 500;">U kunt hier terecht voor:</p>
+                    <ul class="funnel-services">
+                        <li>Restauratieve behandelingen</li>
+                        <li>Cosmetische verbeteringen</li>
+                        <li>Porseleinen facings</li>
+                        <li>Complexe behandelplannen</li>
+                        <li>Slijtage, breuken of oude restauraties</li>
+                        <li>Smile design</li>
+                        <li>Second opinions</li>
+                    </ul>
+                    <a href="https://form.typeform.com/to/Zt7viLwa?typeform-source=mondzorgsloterweg.nl" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Cosmetische & Restauratieve Tandheelkunde</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Introduction (shown only for Algemene Tandheelkunde) -->
+    <section class="form-intro" id="formIntro" style="display: none;">
+        <div class="container">
+            <div class="section-header">
+                <button class="back-button" onclick="goBackToSelection()" style="margin-bottom: 30px; background: none; border: 1px solid var(--charcoal); color: var(--charcoal); padding: 10px 20px; cursor: pointer; font-family: var(--font-body); font-size: 14px; letter-spacing: 0.1em;">← Terug naar keuze</button>
+                <h2>MAAK EEN AFSPRAAK</h2>
+                <div class="divider"></div>
+                <p class="subtitle">
+                    Vul onderstaand formulier in en wij nemen binnen 24 uur contact met u op om een afspraak in te plannen. 
+                    Voor spoedgevallen kunt u ons direct bereiken op <a href="tel:+31615231259" style="color: var(--accent);">+31 (0)6 15231259</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form (shown only for Algemene Tandheelkunde) -->
+    <section class="form-section" id="formSection" style="display: none;">
+        <div class="container">
+            <div class="form-container">
+                <form id="registrationForm" class="registration-form">
+                    <h3 style="margin-bottom: 40px; text-align: center; color: var(--primary-dark);">Persoonlijke Gegevens</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Voornaam *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Achternaam *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mailadres *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefoonnummer *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="birthdate">Geboortedatum *</label>
+                            <input type="date" id="birthdate" name="birthdate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bsn">BSN-nummer (optioneel)</label>
+                            <input type="text" id="bsn" name="bsn">
+                        </div>
+                    </div>
+
+                    <h3 style="margin: 50px 0 30px; text-align: center; color: var(--primary-dark);">Adresgegevens</h3>
+
+                    <div class="form-group">
+                        <label for="street">Straat *</label>
+                        <input type="text" id="street" name="street" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="houseNumber">Huisnummer *</label>
+                            <input type="text" id="houseNumber" name="houseNumber" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="addition">Toevoeging</label>
+                            <input type="text" id="addition" name="addition">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="zipCode">Postcode *</label>
+                            <input type="text" id="zipCode" name="zipCode" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">Plaats *</label>
+                            <input type="text" id="city" name="city" required>
+                        </div>
+                    </div>
+
+                    <h3 style="margin: 50px 0 30px; text-align: center; color: var(--primary-dark);">Betaling & Verzekering</h3>
+
+                    <div class="insurance-notice-inline" style="margin-bottom: 30px;">
+                        <p>
+                            <strong>⚠️ Belangrijk:</strong> Wij werken niet met verzekeraars. Alle behandelingen dienen direct na afloop 
+                            te worden betaald. U ontvangt een factuur die u zelf kunt indienen bij uw zorgverzekeraar om een eventuele 
+                            vergoeding te claimen, afhankelijk van uw polisvoorwaarden.
+                        </p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="insurance">Zorgverzekeraar (optioneel - voor eigen administratie)</label>
+                        <select id="insurance" name="insurance">
+                            <option value="">Selecteer uw zorgverzekeraar</option>
+                            <option value="CZ">CZ</option>
+                            <option value="VGZ">VGZ</option>
+                            <option value="Zilveren Kruis">Zilveren Kruis</option>
+                            <option value="Menzis">Menzis</option>
+                            <option value="DSW">DSW</option>
+                            <option value="ONVZ">ONVZ</option>
+                            <option value="De Friesland">De Friesland</option>
+                            <option value="Caresq">Caresq (ASR)</option>
+                            <option value="Geen verzekering">Geen aanvullende verzekering</option>
+                            <option value="Anders">Anders</option>
+                        </select>
+                    </div>
+
+                    <h3 style="margin: 50px 0 30px; text-align: center; color: var(--primary-dark);">Behandeling & Voorkeuren</h3>
+
+                    <div class="form-group">
+                        <label for="treatment">Type behandeling / reden van afspraak *</label>
+                        <select id="treatment" name="treatment" required>
+                            <option value="">Selecteer een optie</option>
+                            <option value="Controle">Controle & Preventie</option>
+                            <option value="Mondhygiëne">Mondhygiënist / Reiniging</option>
+                            <option value="Kiespijn">Kiespijn / Spoedgeval</option>
+                            <option value="Vulling">Vulling of restauratie</option>
+                            <option value="Esthetisch">Esthetische tandheelkunde (veneers, bleaching)</option>
+                            <option value="Implantaat">Implantaat</option>
+                            <option value="Orthodontie">Orthodontie (Invisalign / beugel)</option>
+                            <option value="Kroon">Kroon of brug</option>
+                            <option value="Wortelkanaal">Wortelkanaalbehandeling</option>
+                            <option value="Anders">Anders</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preferredDate">Gewenste datum (indicatie)</label>
+                        <input type="date" id="preferredDate" name="preferredDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preferredTime">Voorkeurstijd</label>
+                        <select id="preferredTime" name="preferredTime">
+                            <option value="">Selecteer een voorkeurstijd</option>
+                            <option value="Ochtend">Ochtend (09:00 - 12:00)</option>
+                            <option value="Middag">Middag (12:00 - 15:00)</option>
+                            <option value="Avond">Avond (15:00 - 17:00)</option>
+                            <option value="Geen voorkeur">Geen voorkeur</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="previousDentist">Huidige/vorige tandarts (indien van toepassing)</label>
+                        <input type="text" id="previousDentist" name="previousDentist">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="referral">Hoe heeft u ons gevonden?</label>
+                        <select id="referral" name="referral">
+                            <option value="">Selecteer een optie</option>
+                            <option value="Google">Google / zoekmachine</option>
+                            <option value="Social Media">Social media (Instagram, TikTok, Facebook)</option>
+                            <option value="Aanbeveling">Aanbeveling van bekenden</option>
+                            <option value="Huisarts">Verwijzing huisarts</option>
+                            <option value="Anders">Anders</option>
+                        </select>
+                    </div>
+
+                    <h3 style="margin: 50px 0 30px; text-align: center; color: var(--primary-dark);">Medische Informatie</h3>
+
+                    <div class="form-group">
+                        <label for="medicalHistory">Heeft u medische aandoeningen of gebruikt u medicijnen?</label>
+                        <textarea id="medicalHistory" name="medicalHistory" placeholder="Bijvoorbeeld: diabetes, hartproblemen, allergieën, bloedverdunners, etc."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="dentalAnxiety" value="yes">
+                            Ik heb angst voor de tandarts
+                        </label>
+                        <label>
+                            <input type="checkbox" name="pregnant" value="yes">
+                            Ik ben zwanger
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergies" value="yes">
+                            Ik heb allergieën (gelieve toe te lichten in het opmerkingenveld)
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">Aanvullende opmerkingen of vragen</label>
+                        <textarea id="comments" name="comments" placeholder="Heeft u nog specifieke vragen of opmerkingen? Laat het ons weten!"></textarea>
+                    </div>
+
+                    <h3 style="margin: 50px 0 30px; text-align: center; color: var(--primary-dark);">Akkoord & Toestemming</h3>
+
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="terms" value="yes" required>
+                            Ik ga akkoord met de <a href="#" style="color: var(--primary-gold);">algemene voorwaarden</a> *
+                        </label>
+                        <label>
+                            <input type="checkbox" name="privacy" value="yes" required>
+                            Ik heb de <a href="#" style="color: var(--primary-gold);">privacy policy</a> gelezen en begrepen *
+                        </label>
+                        <label>
+                            <input type="checkbox" name="newsletter" value="yes">
+                            Ik wil graag de nieuwsbrief ontvangen met tips en aanbiedingen
+                        </label>
+                        <label>
+                            <input type="checkbox" name="contactPermission" value="yes" required>
+                            Ik geef toestemming om contact met mij op te nemen voor het maken van een afspraak *
+                        </label>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">VERZENDEN</button>
+                        <p style="margin-top: 20px; font-size: 13px; color: var(--text-light);">
+                            * Verplichte velden. Uw gegevens worden vertrouwelijk behandeld.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Info Section -->
+    <section class="info-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Nieuwe Patiënten Welkom</h3>
+                    <p>
+                        Wij staan altijd open voor nieuwe patiënten. Of u nu op zoek bent naar een nieuwe vaste tandarts, 
+                        een second opinion wenst, of een specifieke behandeling nodig heeft - u bent van harte welkom bij Mondzorg Sloterweg.
+                    </p>
+                </div>
+                <div class="info-card">
+                    <h3>Eerste Consult</h3>
+                    <p>
+                        Tijdens uw eerste bezoek maken we uitgebreid kennis. We voeren een grondig onderzoek uit, 
+                        bespreken uw wensen en verwachtingen, en stellen samen met u een behandelplan op dat perfect 
+                        aansluit bij uw situatie.
+                    </p>
+                </div>
+                <div class="info-card">
+                    <h3>Spoedzorg</h3>
+                    <p>
+                        Heeft u acute tandpijn of een tandheelkundig noodgeval? Neem dan direct telefonisch contact 
+                        met ons op via <a href="tel:+31615231259" style="color: var(--primary-gold);">+31 (0)6 15231259</a>. 
+                        Wij proberen spoedgevallen binnen 24 uur te helpen.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed - Elfsight Widget -->
+    <section class="instagram-feed">
+        <div class="instagram-header">
+            <a href="https://www.instagram.com/dentistfarbod/" target="_blank" rel="noopener" class="instagram-follow-btn">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+                Follow
+            </a>
+            <span class="instagram-title">F O L L O W &nbsp; U S &nbsp; O N &nbsp; S O C I A L &nbsp; M E D I A</span>
+        </div>
+        <!-- Elfsight Instagram Feed | @dentistfarbod -->
+        <script src="https://elfsightcdn.com/platform.js" async></script>
+        <div class="elfsight-app-ad20eb76-d7b3-4835-a6a2-314778382dc2" data-elfsight-app-lazy></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CONTACT</h3>
+                    <p><a href="tel:+31615231259">+31 (0)6 15231259</a></p>
+                    <p><a href="mailto:info@mondzorgsloterweg.nl">info@mondzorgsloterweg.nl</a></p>
+                </div>
+                <div class="footer-col">
+                    <h3>LOCATIE</h3>
+                    <p>Mondzorg Sloterweg</p>
+                    <p>Sloterweg 1160</p>
+                    <p>1066 CV Amsterdam</p>
+                    <p>Gratis Parkeren</p>
+                </div>
+                <div class="footer-col">
+                    <h3>OPENINGSTIJDEN</h3>
+                    <p>Maandag & Dinsdag: 09:00-17:00</p>
+                    <p>Woensdag: gesloten</p>
+                    <p>Donderdag & Vrijdag: 09:00-17:00</p>
+                    <p>Zaterdag & Zondag: Gesloten</p>
+                    <p>Spoed: Alleen op afspraak</p>
+                </div>
+                <div class="footer-col">
+                    <h3>MAAK EEN AFSPRAAK</h3>
+                    <a href="inschrijven.html" class="btn btn-outline-light">BEKIJK BEHANDELINGEN</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mondzorg Sloterweg - <a href="#">Algemene voorwaarden</a> - <a href="#">Privacy policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Handle option selection
+        function selectOption(option) {
+            const selectionFunnel = document.getElementById('selectionFunnel');
+            const formIntro = document.getElementById('formIntro');
+            const formSection = document.getElementById('formSection');
+            
+            // Hide selection funnel
+            selectionFunnel.style.display = 'none';
+            
+            if (option === 'algemene') {
+                // Show form for Algemene Tandheelkunde
+                formIntro.style.display = 'block';
+                formSection.style.display = 'block';
+                
+                // Scroll to form
+                setTimeout(() => {
+                    formIntro.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 100);
+            }
+        }
+        
+        // Go back to selection
+        function goBackToSelection() {
+            const selectionFunnel = document.getElementById('selectionFunnel');
+            const formIntro = document.getElementById('formIntro');
+            const formSection = document.getElementById('formSection');
+            
+            // Show selection funnel
+            selectionFunnel.style.display = 'block';
+            
+            // Hide all forms
+            formIntro.style.display = 'none';
+            formSection.style.display = 'none';
+            
+            // Scroll to top
+            setTimeout(() => {
+                selectionFunnel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 100);
+        }
+
+        // Check if page loaded with #algemene anchor and auto-select
+        window.addEventListener('DOMContentLoaded', function() {
+            if (window.location.hash === '#algemene') {
+                // Small delay to ensure DOM is ready
+                setTimeout(() => {
+                    selectOption('algemene');
+                }, 300);
+            }
+        });
+    </script>
+
+    <!-- Floating Call Button -->
+    <a href="tel:+31615231259" class="floating-call-btn" style="position: fixed; bottom: 120px; right: 30px; z-index: 10000; width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, rgba(184, 163, 105, 0.4) 0%, rgba(184, 163, 105, 0.15) 50%, rgba(184, 163, 105, 0.05) 100%); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 2px solid rgba(184, 163, 105, 0.3); box-shadow: 0 8px 32px rgba(184, 163, 105, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.3); display: flex; align-items: center; justify-content: center; transform: rotate(-15deg); transition: all 0.3s ease; text-decoration: none;">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(15deg);">
+            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" fill="rgba(184, 163, 105, 0.9)"/>
+        </svg>
+    </a>
+
+    <!-- Sticky Appointment Buttons -->
+    <div class="sticky-appointment" style="position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999; display: flex; justify-content: center; gap: 12px; padding: 14px 24px; background: rgba(255,255,255,0.95); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px); box-shadow: 0 -8px 32px rgba(0,0,0,0.12);">
+        <a href="#algemene" class="btn btn-primary" onclick="event.preventDefault();selectOption('algemene');">ALGEMENE TANDHEELKUNDE</a>
+        <a href="https://form.typeform.com/to/Zt7viLwa?typeform-source=mondzorgsloterweg.nl" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">COSMETISCH & RESTAURATIEF</a>
+    </div>
+</body>
+</html>
+
