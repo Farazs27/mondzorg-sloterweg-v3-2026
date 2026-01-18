@@ -1,0 +1,9 @@
+# Section 2 Logos
+Place your service and brand logos here.
+Name them: logo1.png, logo2.png, logo3.png, etc.
+
+Examples:
+- Dental product brands
+- Equipment manufacturers
+- Technology partners
+- Treatment brands

@@ -1,0 +1,11 @@
+# Section 3 Logos
+Place your media outlet logos here.
+Name them: logo1.png, logo2.png, logo3.png, etc.
+
+Examples:
+- RTL
+- NRC
+- NPO Radio 1
+- TikTok
+- Instagram
+- Other media outlets
